@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test / tooling caches
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Conda / venv
+.conda/
+.venv/
+venv/
+
+# OS
+.DS_Store
