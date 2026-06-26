@@ -1,4 +1,4 @@
-r"""
+"""
 Discretisation schemes for SDEs.
 ================================
 
